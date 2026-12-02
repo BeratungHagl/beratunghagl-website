@@ -1,5 +1,5 @@
 // Cookie-Consent + Google-Ads-Tag (AW-496686154) – strikt opt-in.
-// Google wird NICHT geladen, bevor der Besucher aktiv zustimmt (DSGVO/TTDSG).
+// Google wird NICHT geladen, bevor der Besucher aktiv zustimmt (DSGVO/TDDDG).
 // Zusätzlich Google Consent Mode v2 (Default: denied, bei Zustimmung: granted).
 (function () {
   var KEY = "cookie-consent-v1";
