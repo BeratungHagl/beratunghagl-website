@@ -8,11 +8,7 @@
 <link rel="canonical" href="https://andreas-hagl.de/datenschutz" />
 <meta name="robots" content="noindex,follow" />
 <link rel="icon" type="image/png" href="/assets/logo-mark.png" />
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" />
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" media="print" onload="this.media='all'" />
-<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" /></noscript>
+<link rel="preload" href="/assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
 <link rel="stylesheet" href="/assets/styles.css" />
 </head>
 <body>
@@ -80,17 +76,15 @@
       <h2>III. Erfassung von Daten beim Besuch unserer Website</h2>
       <h3>Server-Logdaten (Hosting)</h3>
       <p>Diese Website wird bei Vercel Inc., 340 S Lemon Ave #4133, Walnut, CA 91789,
-        USA gehostet. Beim Aufruf der Website erfasst unser Hosting-Provider
-        automatisch Informationen in sogenannten Server-Logfiles, die Ihr Browser
-        automatisch übermittelt: Browsertyp und -version, verwendetes
-        Betriebssystem, Referrer-URL, Uhrzeit der Serveranfrage und
-        IP-Adresse. Diese Daten sind nicht bestimmten Personen zuordenbar und
-        werden nach spätestens 30 Tagen gelöscht, sofern keine gesetzliche
-        Aufbewahrungspflicht besteht. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f)
-        DSGVO (berechtigtes Interesse am sicheren und stabilen Betrieb der Website).
-        Da Vercel Inc. ihren Sitz in den USA hat, kann eine Datenübermittlung in
-        Drittländer nicht ausgeschlossen werden; Vercel verpflichtet sich hierbei
-        zur Einhaltung der EU-Standardvertragsklauseln.</p>
+        USA gehostet. Beim Aufruf der Website erfasst Vercel automatisch Informationen in
+        Server-Logfiles, die Ihr Browser übermittelt: Browsertyp und -version,
+        Betriebssystem, Referrer-URL, Uhrzeit der Anfrage und IP-Adresse. Wir werten diese
+        Daten nicht aus, um Sie als Person zu erkennen. Vercel hält sie in unserem Tarif nur
+        kurzzeitig vor (derzeit eine Stunde) und löscht sie danach automatisch.
+        Rechtsgrundlage ist Art. 6 Abs. 1 lit. f) DSGVO (berechtigtes Interesse am sicheren
+        und stabilen Betrieb der Website). Mit Vercel besteht ein
+        Auftragsverarbeitungsvertrag. Die Übermittlung in die USA stützt sich auf das
+        EU-US Data Privacy Framework, ergänzend auf die EU-Standardvertragsklauseln.</p>
 
       <h3>Cookies und Einwilligung</h3>
       <p>Beim ersten Besuch erscheint ein Hinweisbanner. Standardmäßig setzen wir keine
@@ -110,7 +104,9 @@
         bei uns gespeichert. Diese Daten geben wir nicht ohne Ihre Einwilligung
         weiter. Rechtsgrundlage ist Art. 6 Abs. 1 lit. b) bzw. f) DSGVO. Die Daten
         werden gelöscht, sobald sie für die Erreichung des Zwecks ihrer Erhebung
-        nicht mehr erforderlich sind.</p>
+        nicht mehr erforderlich sind. Unser E-Mail-Postfach wird von der IONOS SE,
+        Elgendorfer Str. 57, 56410 Montabaur, Deutschland, auf Grundlage eines
+        Auftragsverarbeitungsvertrags betrieben.</p>
 
       <h3>Einsatz von KI zur Bearbeitung von E-Mails</h3>
       <p>Zur Vorbereitung von Antworten auf Ihre E-Mails setzen wir den KI-Dienst
@@ -214,8 +210,9 @@
         <li>Unterlagen zur Gesprächsvorbereitung in ACOS löschen wir zu denselben Zeitpunkten.
           Technische Protokolle der Recherche und Sicherungskopien unserer Kundenverwaltung löschen
           wir nach 30 Tagen.</li>
-        <li>Entsteht ein Auftrag, gelten die Hinweise für Mandanten und die gesetzlichen
-          Aufbewahrungsfristen.</li>
+        <li>Entsteht ein Auftrag, verarbeiten wir Ihre Daten zur Durchführung des Vertrags
+          (Art. 6 Abs. 1 lit. b) DSGVO) und bewahren sie nach den gesetzlichen Fristen auf
+          (§ 147 AO, § 257 HGB: bis zu zehn Jahre).</li>
       </ul>
 
       <div class="callout">
@@ -230,14 +227,6 @@
 
       <h2>V. Eingebundene Drittanbieter-Dienste</h2>
 
-      <h3>Google Fonts</h3>
-      <p>Zur einheitlichen Darstellung von Schriftarten bindet diese Website
-        Web-Fonts von Google Ireland Limited, Gordon House, Barrow Street, Dublin 4,
-        Irland ein. Beim Aufruf einer Seite lädt Ihr Browser die benötigten
-        Schriften von Servern Googles, wodurch Ihre IP-Adresse an Google übermittelt
-        wird. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f) DSGVO. Weitere Informationen:
-        <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a>.</p>
-
       <h3>Google Ads (Google-Tag) – nur mit Einwilligung</h3>
       <p>Sofern Sie über das Cookie-Banner eingewilligt haben, binden wir den Google-Tag
         (gtag.js) der Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland
@@ -247,35 +236,49 @@
         eine Übermittlung in die USA ist dabei möglich. Wir verwenden den Google Consent
         Mode v2: Ohne Ihre Einwilligung wird das Skript nicht geladen und es werden keine
         entsprechenden Cookies gesetzt. Rechtsgrundlage ist Ihre Einwilligung nach
-        Art. 6 Abs. 1 lit. a) DSGVO und § 25 Abs. 1 TTDSG. Sie können die Einwilligung
+        Art. 6 Abs. 1 lit. a) DSGVO und § 25 Abs. 1 TDDDG. Sie können die Einwilligung
         jederzeit mit Wirkung für die Zukunft über „Cookie-Einstellungen" im Fußbereich
         widerrufen. Weitere Informationen:
         <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a>.</p>
 
       <h3>Calendly (Terminbuchung)</h3>
-      <p>Für die Buchung von Beratungsterminen verlinken wir auf den externen Dienst
-        Calendly, Calendly LLC, 271 17th St NW, Atlanta, GA 30363, USA. Erst wenn
-        Sie aktiv auf einen entsprechenden Button klicken, öffnet sich die Buchungsseite
-        von Calendly in einem neuen Tab und es findet eine direkte Verbindung zu
-        Calendly-Servern statt. Die dort eingegebenen Daten (Name, E-Mail, gewünschter
-        Termin) verarbeitet Calendly gemäß eigener Datenschutzerklärung:
-        <a href="https://calendly.com/privacy" target="_blank" rel="noopener">calendly.com/privacy</a>.
-        Rechtsgrundlage ist Art. 6 Abs. 1 lit. f) DSGVO bzw. Ihre Einwilligung durch
-        aktiven Klick.</p>
+      <p>Für die Buchung von Beratungsterminen nutzen wir Calendly (Calendly LLC,
+        271 17th St NW, Atlanta, GA 30363, USA) auf Grundlage eines
+        Auftragsverarbeitungsvertrags. Die Buchungsseite öffnet sich erst, wenn Sie aktiv
+        auf einen entsprechenden Button klicken. Dort geben Sie Name, E-Mail-Adresse und
+        den gewünschten Termin an. Diese Daten übernehmen wir in unseren Kalender (Google
+        Workspace) und in unsere Kundenverwaltung, um das Gespräch vorzubereiten.
+        Rechtsgrundlage ist Art. 6 Abs. 1 lit. b) DSGVO (Durchführung vorvertraglicher
+        Maßnahmen auf Ihre Anfrage). Die Übermittlung in die USA stützt sich auf das
+        EU-US Data Privacy Framework bzw. die EU-Standardvertragsklauseln. Details:
+        <a href="https://calendly.com/privacy" target="_blank" rel="noopener">calendly.com/privacy</a>.</p>
 
-      <h3>Brevo (Newsletter-Anmeldung)</h3>
-      <p>Für die Newsletter-Anmeldung verlinken wir auf ein Anmeldeformular des
-        Anbieters Brevo SAS (vormals Sendinblue), 55 Rue d'Amsterdam, 75008 Paris,
-        Frankreich. Mit der Anmeldung willigen Sie in die Verarbeitung Ihrer
-        E-Mail-Adresse zum Zweck des Newsletter-Versands ein (Art. 6 Abs. 1 lit. a)
-        DSGVO). Sie können diese Einwilligung jederzeit über den Abmeldelink im
-        Newsletter widerrufen. Details: <a href="https://www.brevo.com/de/legal/privacypolicy/" target="_blank" rel="noopener">brevo.com/de/legal/privacypolicy</a>.</p>
+      <h3>Brevo (Newsletter)</h3>
+      <p>Unseren Newsletter versenden wir über Brevo SAS, 55 Rue d'Amsterdam, 75008 Paris,
+        Frankreich, auf Grundlage eines Auftragsverarbeitungsvertrags.</p>
+      <p><strong>Anmeldung:</strong> Über unser Anmeldeformular willigen Sie in den Empfang
+        des Newsletters ein (Art. 6 Abs. 1 lit. a) DSGVO). Die Anmeldung bestätigen Sie über
+        einen Link in einer E-Mail (Double-Opt-In). Wir speichern den Zeitpunkt der Anmeldung
+        und der Bestätigung als Nachweis.</p>
+      <p><strong>Kunden:</strong> Haben Sie uns einen Auftrag erteilt, senden wir Ihnen den
+        Newsletter mit Informationen zu ähnlichen eigenen Leistungen auch ohne gesonderte
+        Einwilligung (§ 7 Abs. 3 UWG, Art. 6 Abs. 1 lit. f) DSGVO). Sie können dem jederzeit
+        widersprechen, ohne dass dafür andere als die Übermittlungskosten nach den
+        Basistarifen entstehen.</p>
+      <p><strong>Auswertung:</strong> Brevo erfasst, ob ein Newsletter geöffnet und welche
+        Links angeklickt wurden, damit wir die Inhalte verbessern können.</p>
+      <p><strong>Abmeldung:</strong> Jeder Newsletter enthält einen Abmeldelink. Danach
+        löschen wir Ihre Adresse aus dem Verteiler; zum Nachweis, dass wir Ihre Abmeldung
+        beachten, bleibt sie in einer Sperrliste. Details:
+        <a href="https://www.brevo.com/de/legal/privacypolicy/" target="_blank" rel="noopener">brevo.com/de/legal/privacypolicy</a>.</p>
 
       <h3>Whitepaper-Anforderung</h3>
       <p>Wenn Sie über das Formular ein Whitepaper anfordern, verarbeiten wir Ihre
         E-Mail-Adresse, um Ihnen das gewünschte Whitepaper zuzusenden und die Anfrage zu
         bearbeiten. Die Zustellung und die interne Benachrichtigung erfolgen über unseren
-        Dienstleister Brevo SAS (siehe oben). Rechtsgrundlage ist Art. 6 Abs. 1 lit. b)
+        Dienstleister Brevo SAS (siehe oben). Ihre E-Mail-Adresse und das angeforderte
+        Whitepaper speichern wir dabei als Kontakt bei Brevo. Haben Sie den Newsletter nicht
+        gewählt, löschen wir diesen Eintrag nach sechs Monaten. Rechtsgrundlage ist Art. 6 Abs. 1 lit. b)
         DSGVO (Durchführung vorvertraglicher bzw. auf Ihre Anfrage hin erfolgender
         Maßnahmen). Eine Aufnahme in unseren Newsletter erfolgt nur, wenn Sie das
         entsprechende Kästchen aktiv anwählen (Einwilligung nach Art. 6 Abs. 1 lit. a)

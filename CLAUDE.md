@@ -8,7 +8,7 @@ Ziel: Onepage-Abo kündbar machen, Domain beratung-hagl.de auf Vercel.
 - Statisches HTML/CSS (kein Build-Step), pro Route ein Ordner mit `index.html`
   (z. B. `compliance-kmu/index.html`) für saubere URLs ohne `.html`-Endung.
 - Gemeinsames Stylesheet: `assets/styles.css`, Nav-Toggle-JS: `assets/nav.js`.
-- Schrift: Inter (Google Fonts).
+- Schrift: Inter, lokal unter `assets/fonts/` (`@font-face` in `styles.css`). Kein Google Fonts einbinden (DSGVO).
 - Header/Footer/Nav sind in jeder Seite dupliziert (kein Build-Step) — bei
   Nav-/Footer-Änderungen alle Seiten konsistent nachziehen.
 
