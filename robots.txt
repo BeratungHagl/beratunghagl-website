@@ -1,4 +1,52 @@
+# robots.txt — Beratungsunternehmen Hagl
+# Reguläre Suchmaschinen und KI-/Antwort-Crawler sind ausdrücklich willkommen.
+# Seiten mit eigenem <meta name="robots" content="noindex"> (z. B. Kampagnenseiten)
+# bleiben über diese Anweisung aus dem Index — hier bewusst nicht per Disallow gesperrt,
+# damit das noindex gelesen werden kann.
+
 User-agent: *
+Allow: /
+
+# --- KI-Antwort- und Trainings-Crawler (ausdrücklich erlaubt) ---
+# OpenAI / ChatGPT
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+# Anthropic / Claude
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+# Perplexity
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+# Google (Gemini / AI Overviews) und Apple
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+# Microsoft Bing / Copilot und Amazon
+User-agent: Bingbot
+Allow: /
+
+User-agent: Amazonbot
 Allow: /
 
 Sitemap: https://andreas-hagl.de/sitemap.xml
