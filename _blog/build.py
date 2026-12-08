@@ -52,7 +52,7 @@ ORG_PERSON = [
         "founder": {"@id": f"{SITE}/#person"},
         "sameAs": ["https://www.linkedin.com/company/beratungsunternehmen-hagl/",
                    "https://www.facebook.com/BeratungHagl",
-                   "https://www.alchimedus.de/beraterstandorte/beratungsunternehmen-hagl-2/"],
+                   "https://www.alchimedus.de/beraterstandorte/beratungsunternehmen-hagl-2/", "https://www.wikidata.org/wiki/Q142398821"],
     },
     {
         "@type": "Person",
@@ -63,7 +63,7 @@ ORG_PERSON = [
         "url": f"{SITE}/#ueber-mich",
         "worksFor": {"@id": f"{SITE}/#organization"},
         "memberOf": {"@type": "Organization", "name": "Alchimedus® consulting network"},
-        "sameAs": ["https://de.linkedin.com/in/andreas-hagl"],
+        "sameAs": ["https://de.linkedin.com/in/andreas-hagl", "https://www.wikidata.org/wiki/Q142398841"],
     },
 ]
 
