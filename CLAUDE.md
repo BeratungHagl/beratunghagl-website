@@ -49,9 +49,9 @@ ProfessionalService- + Person-Schema.
 - Brevo/Sendinblue (Newsletter): sibforms-Serve-Link, nur Link, kein Embed
 - Alchimedus-Fördermittelcheck: externer Link (personalisierter Tracking-Link, nicht dekodieren/ändern)
 - WhatsApp: `https://wa.me/491704792475`
-- Keine Analytics/Tracking-Cookies eingebunden (Entscheidung: schlanker & DSGVO-einfacher
-  als die alte Seite mit Google Ads/Analytics/Cookiebot — ggf. mit Andreas abstimmen,
-  falls Tracking zurückgewünscht wird → dann Cookie-Consent-Banner nötig).
+- Google-Tag AW-496686154 (Google Ads + verknüpftes Google Analytics 4) nur nach Opt-in über
+  den eigenen Cookie-Banner `assets/consent.js`; Ablehnen/Widerruf stoppt Google sofort und
+  löscht die Google-Cookies. Neue Google-Verknüpfungen → Datenschutz + Bannertext anpassen.
 
 ## Rechtliches
 Impressum/Datenschutz enthalten echte, geprüfte Daten (Adresse, USt-ID,

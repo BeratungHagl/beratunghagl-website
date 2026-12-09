@@ -1,4 +1,4 @@
-// Cookie-Consent + Google-Ads-Tag (AW-496686154) – strikt opt-in.
+// Cookie-Consent + Google-Tag (AW-496686154, lädt auch verknüpftes Google Analytics 4) – strikt opt-in.
 // Google wird NICHT geladen, bevor der Besucher aktiv zustimmt (DSGVO/TDDDG).
 // Zusätzlich Google Consent Mode v2 (Default: denied, bei Zustimmung: granted).
 (function () {
@@ -72,8 +72,9 @@
     wrap.setAttribute("aria-label", "Hinweis zu Cookies");
     wrap.innerHTML =
       '<div class="cb-inner">' +
-      '<p class="cb-text">Wir setzen Cookies und den Google-Ads-Tag nur mit Ihrer Einwilligung ein, ' +
-      "um die Wirksamkeit unserer Werbung zu messen. Sie können frei entscheiden und Ihre Wahl " +
+      '<p class="cb-text">Mit Ihrer Einwilligung setzen wir Cookies sowie Google Analytics und ' +
+      "Google Ads ein, um die Nutzung der Website auszuwerten und die Wirksamkeit unserer Werbung " +
+      "zu messen. Ohne Einwilligung lädt nichts von Google. Sie können frei entscheiden und Ihre Wahl " +
       'jederzeit über „Cookie-Einstellungen" im Fußbereich ändern. Mehr in der ' +
       '<a href="/datenschutz">Datenschutzerklärung</a>.</p>' +
       '<div class="cb-actions">' +
