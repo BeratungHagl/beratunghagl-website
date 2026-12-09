@@ -154,6 +154,7 @@ def tail(footer):
 
 <script src="/assets/nav.js"></script>
 <script src="/assets/consent.js"></script>
+<script src="/assets/utm.js"></script>
 </body>
 </html>
 """
@@ -269,7 +270,7 @@ def render_post(p, posts, nav, footer):
     <div class="wrap">
       <h2>{e(cta_title)}</h2>{cta_text}
       <div class="btn-row">
-        <a class="btn btn-primary btn-lg" href="{CALENDLY}" target="_blank" rel="noopener">Kostenloses Erstgespräch</a>{cta2}
+        <a class="btn btn-primary btn-lg" href="{CALENDLY}" target="_blank" rel="noopener">Strategie-Call buchen</a>{cta2}
       </div>
     </div>
   </section>
@@ -335,7 +336,7 @@ def render_index(posts, nav, footer):
       <h2>Lieber direkt sprechen?</h2>
       <p class="lead">Im kostenlosen Erstgespräch klären wir, wo in Ihrem Unternehmen der größte Hebel liegt.</p>
       <div class="btn-row">
-        <a class="btn btn-primary btn-lg" href="{CALENDLY}" target="_blank" rel="noopener">Kostenloses Erstgespräch</a>
+        <a class="btn btn-primary btn-lg" href="{CALENDLY}" target="_blank" rel="noopener">Strategie-Call buchen</a>
       </div>
     </div>
   </section>
