@@ -35,8 +35,34 @@
     if (b && b.parentNode) b.parentNode.removeChild(b);
   }
 
+  // Google-Ads-Cookies (z. B. _gcl_au) auf allen Domain-Varianten löschen.
+  function deleteGoogleCookies() {
+    var host = location.hostname;
+    var parts = host.split(".");
+    var domains = ["", host, "." + host];
+    if (parts.length > 2) domains.push("." + parts.slice(-2).join("."));
+    document.cookie.split(";").forEach(function (c) {
+      var name = c.split("=")[0].trim();
+      if (!/^(_gcl_|_ga|_gid|_gac_|_gat|FPGCL|FPAU)/.test(name)) return;
+      domains.forEach(function (d) {
+        document.cookie = name + "=; Max-Age=0; path=/" + (d ? "; domain=" + d : "");
+      });
+    });
+  }
+
   function accept() { set("granted"); removeBanner(); loadGoogle(); }
-  function decline() { set("denied"); removeBanner(); }
+  function decline() {
+    set("denied");
+    removeBanner();
+    // Widerruf nach vorheriger Zustimmung: Google sofort stoppen, Cookies entfernen.
+    if (window.__gtagLoaded && typeof window.gtag === "function") {
+      window.gtag("consent", "update", {
+        ad_storage: "denied", ad_user_data: "denied",
+        ad_personalization: "denied", analytics_storage: "denied",
+      });
+    }
+    deleteGoogleCookies();
+  }
 
   function showBanner() {
     if (document.getElementById("cookie-banner")) return;
@@ -51,8 +77,9 @@
       'jederzeit über „Cookie-Einstellungen" im Fußbereich ändern. Mehr in der ' +
       '<a href="/datenschutz">Datenschutzerklärung</a>.</p>' +
       '<div class="cb-actions">' +
-      '<button type="button" class="btn btn-ghost cb-decline">Ablehnen</button>' +
-      '<button type="button" class="btn btn-primary cb-accept">Akzeptieren</button>' +
+      // Beide Buttons bewusst gleich gestaltet (keine Lenkung zur Zustimmung).
+      '<button type="button" class="btn btn-secondary cb-decline">Ablehnen</button>' +
+      '<button type="button" class="btn btn-secondary cb-accept">Akzeptieren</button>' +
       "</div></div>";
     document.body.appendChild(wrap);
     wrap.querySelector(".cb-accept").addEventListener("click", accept);
