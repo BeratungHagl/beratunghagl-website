@@ -1,4 +1,4 @@
-// Cookie-Consent + Google-Ads-Tag (AW-496686154) – strikt opt-in.
+// Cookie-Consent + Google-Tag (AW-496686154, lädt auch verknüpftes Google Analytics 4) – strikt opt-in.
 // Google wird NICHT geladen, bevor der Besucher aktiv zustimmt (DSGVO/TDDDG).
 // Zusätzlich Google Consent Mode v2 (Default: denied, bei Zustimmung: granted).
 (function () {
@@ -35,8 +35,34 @@
     if (b && b.parentNode) b.parentNode.removeChild(b);
   }
 
+  // Google-Ads-Cookies (z. B. _gcl_au) auf allen Domain-Varianten löschen.
+  function deleteGoogleCookies() {
+    var host = location.hostname;
+    var parts = host.split(".");
+    var domains = ["", host, "." + host];
+    if (parts.length > 2) domains.push("." + parts.slice(-2).join("."));
+    document.cookie.split(";").forEach(function (c) {
+      var name = c.split("=")[0].trim();
+      if (!/^(_gcl_|_ga|_gid|_gac_|_gat|FPGCL|FPAU)/.test(name)) return;
+      domains.forEach(function (d) {
+        document.cookie = name + "=; Max-Age=0; path=/" + (d ? "; domain=" + d : "");
+      });
+    });
+  }
+
   function accept() { set("granted"); removeBanner(); loadGoogle(); }
-  function decline() { set("denied"); removeBanner(); }
+  function decline() {
+    set("denied");
+    removeBanner();
+    // Widerruf nach vorheriger Zustimmung: Google sofort stoppen, Cookies entfernen.
+    if (window.__gtagLoaded && typeof window.gtag === "function") {
+      window.gtag("consent", "update", {
+        ad_storage: "denied", ad_user_data: "denied",
+        ad_personalization: "denied", analytics_storage: "denied",
+      });
+    }
+    deleteGoogleCookies();
+  }
 
   function showBanner() {
     if (document.getElementById("cookie-banner")) return;
@@ -46,13 +72,15 @@
     wrap.setAttribute("aria-label", "Hinweis zu Cookies");
     wrap.innerHTML =
       '<div class="cb-inner">' +
-      '<p class="cb-text">Wir setzen Cookies und den Google-Ads-Tag nur mit Ihrer Einwilligung ein, ' +
-      "um die Wirksamkeit unserer Werbung zu messen. Sie können frei entscheiden und Ihre Wahl " +
+      '<p class="cb-text">Mit Ihrer Einwilligung setzen wir Cookies sowie Google Analytics und ' +
+      "Google Ads ein, um die Nutzung der Website auszuwerten und die Wirksamkeit unserer Werbung " +
+      "zu messen. Ohne Einwilligung lädt nichts von Google. Sie können frei entscheiden und Ihre Wahl " +
       'jederzeit über „Cookie-Einstellungen" im Fußbereich ändern. Mehr in der ' +
       '<a href="/datenschutz">Datenschutzerklärung</a>.</p>' +
       '<div class="cb-actions">' +
-      '<button type="button" class="btn btn-ghost cb-decline">Ablehnen</button>' +
-      '<button type="button" class="btn btn-primary cb-accept">Akzeptieren</button>' +
+      // Beide Buttons bewusst gleich gestaltet (keine Lenkung zur Zustimmung).
+      '<button type="button" class="btn btn-secondary cb-decline">Ablehnen</button>' +
+      '<button type="button" class="btn btn-secondary cb-accept">Akzeptieren</button>' +
       "</div></div>";
     document.body.appendChild(wrap);
     wrap.querySelector(".cb-accept").addEventListener("click", accept);
