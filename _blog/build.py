@@ -62,7 +62,7 @@ ORG_PERSON = [
         "image": f"{SITE}/assets/andreas-hagl.jpg",
         "url": f"{SITE}/#ueber-mich",
         "worksFor": {"@id": f"{SITE}/#organization"},
-        "memberOf": {"@type": "Organization", "name": "Alchimedus® consulting network"},
+        "memberOf": {"@type": "Organization", "name": "Alchimedus® Consulting Network"},
         "sameAs": ["https://de.linkedin.com/in/andreas-hagl", "https://www.wikidata.org/wiki/Q142398841"],
     },
 ]
