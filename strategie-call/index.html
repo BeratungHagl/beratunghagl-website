@@ -43,6 +43,13 @@
   }
   .lp-ph img { width: 56px; height: auto; opacity: 0.35; }
   .lp-ph--wide { aspect-ratio: 4 / 3; max-width: none; }
+  .lp-photo {
+    display: block; width: 100%; max-width: 380px; height: auto; margin: 0 auto;
+    aspect-ratio: 4 / 5; object-fit: cover; border-radius: 16px; border: 1px solid var(--rahmen);
+    box-shadow: 0 12px 36px rgba(20, 32, 28, 0.12); background: var(--hellgrau);
+  }
+  .lp-photo--wide { aspect-ratio: 4 / 3; max-width: none; }
+  .lp-split--img-left { grid-template-columns: 0.9fr 1.1fr; }
   .lp-trust { border-top: 1px solid var(--rahmen); border-bottom: 1px solid var(--rahmen); background: var(--gruen-tint); }
   .lp-trust ul {
     list-style: none; margin: 0 auto; padding: 22px 28px; max-width: var(--maxw);
@@ -88,7 +95,7 @@
     .lp-trust ul { grid-template-columns: repeat(2, 1fr); }
     .lp-split { grid-template-columns: 1fr; gap: 28px; }
     .lp-hero .hero__grid { gap: 32px; }
-    .lp-ph { max-width: 300px; }
+    .lp-ph, .lp-photo:not(.lp-photo--wide) { max-width: 300px; }
   }
   @media (max-width: 720px) {
     .lp-hero { padding: 30px 0 40px; }
@@ -170,11 +177,10 @@
         </div>
         <p class="lp-note">30 Minuten · kostenfrei · online oder telefonisch <mark class="tbc">[bestätigen]</mark></p>
       </div>
-      <!-- PLATZHALTER: Porträt Andreas Hagl (WebP folgt) -->
-      <div class="lp-ph" role="img" aria-label="Platzhalter für ein Porträt von Andreas Hagl">
-        <img src="/assets/logo-mark.png" alt="" width="56" height="56" />
-        Porträt Andreas Hagl<br />(Datei folgt)
-      </div>
+      <img class="lp-photo" src="/assets/strategie-call/strategie-call-hero-760.webp"
+        srcset="/assets/strategie-call/strategie-call-hero-400.webp 400w, /assets/strategie-call/strategie-call-hero-760.webp 760w"
+        sizes="(max-width: 900px) 300px, 380px" width="760" height="950" decoding="async"
+        alt="Andreas Hagl in Pilotenuniform mit weißem Hemd und dunkler Krawatte" />
     </div>
   </header>
 
@@ -303,12 +309,11 @@
 
   <!-- 3.9 Über Andreas Hagl -->
   <section class="tinted">
-    <div class="wrap about__grid">
-      <!-- PLATZHALTER: zweites Porträt oder Arbeitssituation (WebP folgt, dann mit loading="lazy") -->
-      <div class="lp-ph" role="img" aria-label="Platzhalter für ein Foto von Andreas Hagl bei der Arbeit">
-        <img src="/assets/logo-mark.png" alt="" width="56" height="56" loading="lazy" />
-        Porträt oder Arbeitssituation<br />(Datei folgt)
-      </div>
+    <div class="wrap lp-split lp-split--img-left">
+      <img class="lp-photo lp-photo--wide" src="/assets/strategie-call/strategie-call-arbeit-900.webp"
+        srcset="/assets/strategie-call/strategie-call-arbeit-600.webp 600w, /assets/strategie-call/strategie-call-arbeit-900.webp 900w"
+        sizes="(max-width: 900px) calc(100vw - 40px), 480px" width="900" height="675" loading="lazy" decoding="async"
+        alt="Andreas Hagl am Schreibtisch bei der Arbeit an Unterlagen" />
       <div class="about__text">
         <h2>Ihr Ansprechpartner</h2>
         <p>Andreas Hagl ist Strategieberater, systemischer Organisationsentwickler und aktiver
