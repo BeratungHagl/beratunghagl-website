@@ -52,6 +52,10 @@ ProfessionalService- + Person-Schema.
 - Google-Tag AW-496686154 (Google Ads + verknüpftes Google Analytics 4) nur nach Opt-in über
   den eigenen Cookie-Banner `assets/consent.js`; Ablehnen/Widerruf stoppt Google sofort und
   löscht die Google-Cookies. Neue Google-Verknüpfungen → Datenschutz + Bannertext anpassen.
+- Conversion-Tracking: `assets/tracking.js` (auf allen Seiten direkt nach `consent.js`) sendet nur mit
+  Einwilligung je Klick auf calendly.com bzw. tel:/mailto:/WhatsApp ein Google-Ads-Ereignis (Labels nicht ändern).
+  `/danke-strategie-call` und `/danke-rueckruf` zählt Google Ads per URL-Regel – dort KEIN eigenes Ereignis,
+  URLs nicht umbenennen, nicht in Sitemap/Navigation. Neue Seiten: `consent.js` + `tracking.js` einbinden.
 
 ## Rechtliches
 Impressum/Datenschutz enthalten echte, geprüfte Daten (Adresse, USt-ID,
@@ -66,6 +70,16 @@ Berufshaftpflicht). Bei Änderungen an eingebundenen Diensten IMMER auch
 - Nav/Footer übernimmt der Generator aus `index.html` — nach Nav-/Footer-Änderungen neu bauen.
 - `_blog/`, `CLAUDE.md`, `README.md` werden per `.vercelignore` nicht ausgeliefert.
 - Entwürfe: `draft: true` im Kopfblock → wird nicht veröffentlicht.
+
+## Fallbeispiele (/strategie-call, „Aus der Praxis“)
+- Quellen: `_fallbeispiele/<nn>-<name>.txt` (Kopfblock `feld: wert`), Reihenfolge = Dateiname.
+- Nach jeder Änderung: `python _fallbeispiele/build.py` → ersetzt den Block zwischen
+  `<!-- FALLBEISPIELE:START/END -->` in `strategie-call/index.html`. Block nie von Hand ändern.
+- Schalter je Karte: `sichtbar`, `kundenname_freigegeben` (false = anonym: kein Name, Logo, Link,
+  Referenzkontakt), `ansprechpartnerin_freigegeben`, `logo_freigegeben`.
+- Logo: `assets/fallbeispiele/<name>-logo.svg|webp|png|jpg`, danach neu bauen. Keine Logos von Kundenseiten laden.
+- Texte nur wörtlich aus freigegebenen Vorgaben; Formulierungen wie „nach Schätzung“, „soll“, „Ziel“ nie glätten.
+- `_fallbeispiele/` wird per `.vercelignore` nicht ausgeliefert.
 
 ## Deploy
 Nicht eigenmächtig deployen – nur auf ausdrückliche Ansage

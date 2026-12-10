@@ -154,6 +154,7 @@ def tail(footer):
 
 <script src="/assets/nav.js"></script>
 <script src="/assets/consent.js"></script>
+<script src="/assets/tracking.js"></script>
 <script src="/assets/utm.js"></script>
 </body>
 </html>

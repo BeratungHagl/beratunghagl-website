@@ -1,0 +1,23 @@
+---
+# Fallbeispiel für /strategie-call, Abschnitt „Aus der Praxis“ – ANONYM (keine Kundenfreigabe).
+# Nach jeder Änderung im Repo-Root ausführen:  python _fallbeispiele/build.py
+# Kein Firmenname, kein Ort genauer als „Nordrhein-Westfalen“, kein Logo, kein Link, kein Referenzkontakt.
+
+# Schalter (true / false)
+sichtbar: true
+kundenname_freigegeben: false
+ansprechpartnerin_freigegeben: false
+logo_freigegeben: false
+
+titel: Umsetzungsreif geplant: ein System für alle Zahlungsströme
+kopfzeile: Reisebüro · 5 Mitarbeiter · Nordrhein-Westfalen
+merkmale:
+- Prozesse und Organisationsentwicklung
+- KI und Digitalisierung
+- August bis September 2026
+- rund 30 Beratungsstunden
+ausgangslage: Zahlungen kamen über verschiedene Kanäle und wurden von Hand erfasst, vor allem An- und Teilzahlungen. Auch die Verrechnung mit den Reiseveranstaltern und der Abgleich der Schlusszahlungen liefen manuell.
+vorgehen: Ziel war, alle Zahlungsströme in einem System zusammenzuführen. Dafür müssen mehrere Zahlungsdienste und Zahlungskanäle sowie das System der Reiseveranstalter angebunden werden. Andreas Hagl erarbeitete die Konzeption, das Lasten- und Pflichtenheft, die Projektdefinition sowie die Investitions- und Finanzierungsplanung.
+ergebnis: Konzept, Lasten- und Pflichtenheft, Projektdefinition sowie Investitions- und Finanzierungsplan sind übergeben. Auf dieser Grundlage setzt ein IT-Dienstleister eine eigens programmierte Lösung um. Sie soll alle Zahlungsströme abbilden und überwachen, einschließlich An-, Teil- und Schlusszahlungen. Ziel sind 30 bis 50 Prozent weniger Zeitaufwand beim Verbuchen und Kontrollieren der Zahlungen.
+beteiligt: Team des Reisebüros, IT-Dienstleister und Organisationsentwickler Andreas Hagl
+---
