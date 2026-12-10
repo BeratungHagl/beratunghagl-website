@@ -67,6 +67,16 @@ Berufshaftpflicht). Bei Änderungen an eingebundenen Diensten IMMER auch
 - `_blog/`, `CLAUDE.md`, `README.md` werden per `.vercelignore` nicht ausgeliefert.
 - Entwürfe: `draft: true` im Kopfblock → wird nicht veröffentlicht.
 
+## Fallbeispiele (/strategie-call, „Aus der Praxis“)
+- Quellen: `_fallbeispiele/<nn>-<name>.txt` (Kopfblock `feld: wert`), Reihenfolge = Dateiname.
+- Nach jeder Änderung: `python _fallbeispiele/build.py` → ersetzt den Block zwischen
+  `<!-- FALLBEISPIELE:START/END -->` in `strategie-call/index.html`. Block nie von Hand ändern.
+- Schalter je Karte: `sichtbar`, `kundenname_freigegeben` (false = anonym: kein Name, Logo, Link,
+  Referenzkontakt), `ansprechpartnerin_freigegeben`, `logo_freigegeben`.
+- Logo: `assets/fallbeispiele/<name>-logo.svg|webp|png|jpg`, danach neu bauen. Keine Logos von Kundenseiten laden.
+- Texte nur wörtlich aus freigegebenen Vorgaben; Formulierungen wie „nach Schätzung“, „soll“, „Ziel“ nie glätten.
+- `_fallbeispiele/` wird per `.vercelignore` nicht ausgeliefert.
+
 ## Deploy
 Nicht eigenmächtig deployen – nur auf ausdrückliche Ansage
 (siehe [[feedback-superanalyst-deploy]], gilt sinngemäß für alle Hagl-Projekte).

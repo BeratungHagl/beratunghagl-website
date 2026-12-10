@@ -1,0 +1,35 @@
+---
+# Fallbeispiel für /strategie-call, Abschnitt „Aus der Praxis“.
+# Nach jeder Änderung im Repo-Root ausführen:  python _fallbeispiele/build.py
+# Reihenfolge der Karten = Reihenfolge der Dateinamen (01-, 02-, …).
+
+# Schalter (true / false)
+sichtbar: true
+kundenname_freigegeben: true
+ansprechpartnerin_freigegeben: true
+logo_freigegeben: true
+
+# Logo-Datei: assets/fallbeispiele/trustfood-chocqlate-logo.svg (oder .webp / .png)
+# Fehlt die Datei, erscheint die Karte ohne Logo.
+logo_alt: Logo CHOCQLATE
+
+titel: Rechnungswesen digital integriert – Liquidität im Blick
+# kopfzeile_name nur bei kundenname_freigegeben: true
+kopfzeile_name: Trustfood GmbH · CHOCQLATE
+kopfzeile: Bio-Schokoladenmarke · 4 Mitarbeiter und mehrere Teilzeitkräfte auf Märkten
+merkmale:
+- Prozesse und Organisationsentwicklung
+- KI und Digitalisierung
+- Oktober 2025 bis Februar 2026
+- 24 Beratungsstunden
+ausgangslage: Es fehlte der genaue Überblick. Ein strukturiertes Controlling gab es nicht, die Zahlen waren nicht zentral erfasst.
+vorgehen: Am Anfang stand eine genaue Analyse der bestehenden Abläufe im internen Rechnungswesen. Daraus entstanden konkrete Ansatzpunkte für Automatisierung. In moderierten Workshops wählte das Team anhand klar definierter Anforderungen passende ERP- und Buchhaltungslösungen aus. Wichtigstes Auswahlkriterium war, dass die Lösung alle Kernprozesse verbinden kann: Lager, Vertrieb mit Shop-Anbindung, Versand, Mahnwesen, Buchhaltung und Controlling. Die ausgewählten Lösungen wurden in einer „Inkubationszone“ mit echten Abläufen und Daten getestet, angepasst und anschließend in den Regelbetrieb überführt.
+ergebnis: Das neue ERP-System ist im Einsatz. Buchhaltung und Controlling sind gestrafft, die Prozesse digital verbunden und überwiegend intern abgebildet. Der Zeitaufwand im Rechnungswesen liegt nach Schätzung um 20 bis 30 Prozent niedriger, bei deutlich besserem Überblick. Die Geschäftsleitung steuert Liquidität und Wirtschaftlichkeit besser. Bei den Kosten peilt das Unternehmen eine Ersparnis von rund 30 Prozent an.
+beteiligt: Geschäftsleitung, Assistent der Geschäftsführung, Vertriebsleitung, Buchhaltung und Organisationsentwickler Andreas Hagl
+
+# Fußzeile – nur bei kundenname_freigegeben: true
+website_text: chocqlate.com
+website_url: https://www.chocqlate.com
+# Referenzkontakt – zusätzlich nur bei ansprechpartnerin_freigegeben: true
+referenzkontakt: Julia Brodbeck
+---
