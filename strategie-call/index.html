@@ -92,6 +92,10 @@
   .lp-case .lp-case__beteiligt { font-size: 0.88rem; color: var(--mittelgrau); }
   .lp-case .lp-case__fuss { margin: auto 0 0; padding-top: 12px; border-top: 1px solid var(--rahmen); font-size: 0.88rem; color: var(--mittelgrau); }
   .lp-case__fuss a { font-weight: 600; color: var(--gruen-dark); text-underline-offset: 3px; }
+  .lp-testi { margin: 0; display: flex; flex-direction: column; }
+  .lp-testi blockquote { margin: 0 0 16px; flex: 1; }
+  .lp-testi blockquote p { margin: 0; }
+  .lp-testi .who span { display: block; font-weight: 500; margin-top: 2px; }
   section.gruen p.lead { color: #fff; } /* Kontrast 4,7:1 statt 4,1:1 */
   @media (max-width: 900px) {
     .lp-trust ul { grid-template-columns: repeat(2, 1fr); }
@@ -317,8 +321,29 @@
   </section>
   <!-- FALLBEISPIELE:END -->
 
-  <!-- 3.9 Über Andreas Hagl -->
+  <!-- 3.8b Kundenstimmen -->
   <section class="tinted">
+    <div class="wrap">
+      <h2>Das sagen Kunden</h2>
+      <div class="testimonials">
+        <figure class="testimonial lp-testi">
+          <blockquote><p>„Ich arbeite regelmäßig mit Andreas Hagl als Unternehmensberater zusammen und schätze seine professionelle, lösungsorientierte Herangehensweise sehr. Er versteht es, komplexe Herausforderungen effizient zu lösen und tut dies stets mit einer angenehmen menschlichen Note. Die Zusammenarbeit ist stets konstruktiv und sehr wertvoll. Vielen Dank, Andreas, für die ausgezeichnete Kooperation – ich freue mich auf die Fortsetzung!“</p></blockquote>
+          <figcaption class="who">Gabriel Weissenberger M.Sc. BWL StB<span>Steuerberater / Geschäftsführer</span></figcaption>
+        </figure>
+        <figure class="testimonial lp-testi">
+          <blockquote><p>„Herr Hagl macht einen tollen Job. Er hat uns von Anfang bis Ende begleitet und tritt seinen Kunden freundlich und sehr sympathisch gegenüber. Hier wird einem nichts ‚Aufgeschwätzt‘ was man nicht braucht und das ist auch gut so. Fachlich toll und mit einer ausgeprägten Hands-On-Mentalität ausgestattet, hat er unsere Wünsche schnell bearbeitet und unsere Anliegen gelöst.“</p></blockquote>
+          <figcaption class="who">Armin Schaub<span>Geschäftsführer Qualitybase GmbH / Datenschutz und QM für KMU’s</span></figcaption>
+        </figure>
+        <figure class="testimonial lp-testi">
+          <blockquote><p>„Ich wurde von Anfang bis Ende hervorragend beraten. Herr Hagl hat sich viel Zeit genommen, mir genau zuzuhören und wirklich zu verstehen, was ich vorhabe. Auch bei kurzfristigen Änderungen war er immer geduldig und hat sich trotzdem die Zeit genommen, alles gemeinsam mit mir anzupassen. Wir haben zusammen geschaut, was genau machbar ist, vieles noch überarbeitet und ich habe mich dabei jederzeit bestens unterstützt gefühlt. Er arbeitet dabei sehr professionell. Vielen Dank für die großartige Zusammenarbeit!“</p></blockquote>
+          <figcaption class="who">Imre Karatas<span>Inhaber Tegler Onlinehandel / E-Commerce</span></figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3.9 Über Andreas Hagl -->
+  <section>
     <div class="wrap lp-split lp-split--img-left">
       <img class="lp-photo lp-photo--wide" src="/assets/strategie-call/strategie-call-arbeit-900.webp"
         srcset="/assets/strategie-call/strategie-call-arbeit-600.webp 600w, /assets/strategie-call/strategie-call-arbeit-900.webp 900w"
