@@ -13,7 +13,7 @@ logo_freigegeben: true
 # Fehlt die Datei, erscheint die Karte ohne Logo.
 logo_alt: Logo CHOCQLATE
 
-titel: Rechnungswesen digital integriert – Liquidität im Blick
+titel: Auf dem Weg zum digital integrierten Rechnungswesen
 # kopfzeile_name nur bei kundenname_freigegeben: true
 kopfzeile_name: Trustfood GmbH · CHOCQLATE
 kopfzeile: Bio-Schokoladenmarke · 4 Mitarbeiter und mehrere Teilzeitkräfte auf Märkten
@@ -23,8 +23,8 @@ merkmale:
 - Oktober 2025 bis Februar 2026
 - 24 Beratungsstunden
 ausgangslage: Es fehlte der genaue Überblick. Ein strukturiertes Controlling gab es nicht, die Zahlen waren nicht zentral erfasst.
-vorgehen: Am Anfang stand eine genaue Analyse der bestehenden Abläufe im internen Rechnungswesen. Daraus entstanden konkrete Ansatzpunkte für Automatisierung. In moderierten Workshops wählte das Team anhand klar definierter Anforderungen passende ERP- und Buchhaltungslösungen aus. Wichtigstes Auswahlkriterium war, dass die Lösung alle Kernprozesse verbinden kann: Lager, Vertrieb mit Shop-Anbindung, Versand, Mahnwesen, Buchhaltung und Controlling. Die ausgewählten Lösungen wurden in einer „Inkubationszone“ mit echten Abläufen und Daten getestet, angepasst und anschließend in den Regelbetrieb überführt.
-ergebnis: Das neue ERP-System ist im Einsatz. Buchhaltung und Controlling sind gestrafft, die Prozesse digital verbunden und überwiegend intern abgebildet. Der Zeitaufwand im Rechnungswesen liegt nach Schätzung um 20 bis 30 Prozent niedriger, bei deutlich besserem Überblick. Die Geschäftsleitung steuert Liquidität und Wirtschaftlichkeit besser. Bei den Kosten peilt das Unternehmen eine Ersparnis von rund 30 Prozent an.
+vorgehen: Am Anfang stand eine genaue Analyse der bestehenden Abläufe im internen Rechnungswesen. Daraus entstanden konkrete Ansatzpunkte für Automatisierung. In moderierten Workshops wählte das Team anhand klar definierter Anforderungen passende ERP- und Buchhaltungslösungen aus. Wichtigstes Auswahlkriterium war, dass die Lösung alle Kernprozesse verbinden kann: Lager, Vertrieb mit Shop-Anbindung, Versand, Mahnwesen, Buchhaltung und Controlling. Die ausgewählten Lösungen wurden in einer „Inkubationszone“ mit echten Abläufen und Daten getestet und angepasst.
+ergebnis: Die Lösungen sind ausgewählt und erprobt, die Umsetzung hat begonnen, ist aber noch nicht abgeschlossen. Ziel ist, Buchhaltung und Controlling zu straffen, die Prozesse digital zu verbinden und überwiegend intern abzubilden. Angepeilt sind 20 bis 30 Prozent weniger Zeitaufwand im Rechnungswesen bei deutlich besserem Überblick sowie rund 30 Prozent geringere Kosten. Gemessen sind diese Werte noch nicht. Die Geschäftsleitung soll Liquidität und Wirtschaftlichkeit damit besser steuern können.
 beteiligt: Geschäftsleitung, Assistent der Geschäftsführung, Vertriebsleitung, Buchhaltung und Organisationsentwickler Andreas Hagl
 
 # Fußzeile – nur bei kundenname_freigegeben: true
