@@ -144,6 +144,34 @@ footer nav{display:flex;gap:22px;flex-wrap:wrap;margin-bottom:10px;font-weight:6
 }
 @media(max-width:520px){.mods{grid-template-columns:1fr}body{font-size:16.5px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.bar>i{transition:none}}
+/* Anpassung an das Erscheinungsbild von Beratungsunternehmen Hagl (andreas-hagl.de):
+   CI-Grün, Inter (lokal, kein Google Fonts), gerade statt kursive Überschriften. */
+@font-face{font-family:'Inter';font-style:normal;font-weight:100 900;font-display:swap;src:url(/assets/fonts/inter-latin-wght-normal.woff2) format('woff2-variations');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Inter';font-style:normal;font-weight:100 900;font-display:swap;src:url(/assets/fonts/inter-latin-ext-wght-normal.woff2) format('woff2-variations');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1E00-1E9F,U+20A0-20AB,U+20AD-20C0,U+2C60-2C7F,U+A720-A7FF}
+:root{
+  --orange:#517F34; --orange-dark:#3f6427; --orange-soft:#EAF2E0; --ink:#000000; --muted:#4A4A4A; --line:#E0E0E0; --grey:#F2F2F2; --navy:#14201c;
+  --font:'Inter',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
+}
+body{color:#1a1a1a;line-height:1.65;-webkit-font-smoothing:antialiased}
+a{color:#3f6427}
+.btn{border-radius:8px;font-weight:600;background:#517F34}
+.btn:hover{background:#3f6427}
+.btn.ghost{background:#fff;color:#3f6427;border:1px solid #517F34}
+.btn.ghost:hover{background:#EAF2E0;border-color:#517F34}
+.logo .acn b{color:#C64D08}
+.eyebrow{color:#517F34;font-size:12.5px;letter-spacing:.12em}
+h2.big,h3.or,.facts h2,.facts .pct,.kn b{font-style:normal;letter-spacing:-.02em}
+h2.big{color:#000}
+.facts .pct{color:#517F34;white-space:nowrap;font-size:clamp(40px,5.6vw,56px)}
+.kn b{color:#517F34}
+.ic{border-radius:12px;background:#517F34}
+.mod{border-top-color:#517F34}
+.mod .n{color:#517F34}
+.quote{background:linear-gradient(180deg,#517F34,#3f6427)}
+.quote p{font-style:normal;font-weight:500}
+.contact .btn{background:#517F34}
+.contact .btn:hover{background:#6b9e46}
+.score{color:#517F34}
 </style>
 </head>
 <body>
@@ -208,7 +236,7 @@ footer nav{display:flex;gap:22px;flex-wrap:wrap;margin-bottom:10px;font-weight:6
   <div class="divider">
     <h2 class="big" style="color:var(--orange-dark)">Unser Anspruch.</h2>
     <p style="margin-top:14px">Wir wollen keine Fördermittel verbrauchen, nur weil sie verfügbar sind. Wir wollen mit Ihrer Hilfe wirtschaftliche Möglichkeiten erschließen, die weit über den Wert der eingesetzten Mittel hinausreichen.</p>
-    <svg class="swoosh" viewBox="0 0 260 10" aria-hidden="true"><path d="M2 7c60-6 150-7 256-3" stroke="#E96919" stroke-width="5" stroke-linecap="round" fill="none"></path></svg>
+    <svg class="swoosh" viewBox="0 0 260 10" aria-hidden="true"><path d="M2 7c60-6 150-7 256-3" stroke="#517F34" stroke-width="5" stroke-linecap="round" fill="none"></path></svg>
   </div>
 </div></section>
 

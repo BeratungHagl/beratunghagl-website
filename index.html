@@ -173,9 +173,12 @@
 <main id="main">
 
   <!-- ===================== HERO ===================== -->
-  <header class="hero">
-    <div class="wrap hero__grid">
-      <div>
+  <header class="hero hero--bild">
+    <img class="hero__bg" src="/assets/startseite/hero-reiseflughoehe-1280.webp"
+      srcset="/assets/startseite/hero-reiseflughoehe-800.webp 800w, /assets/startseite/hero-reiseflughoehe-1280.webp 1280w, /assets/startseite/hero-reiseflughoehe-1933.webp 1933w"
+      sizes="(max-width: 900px) 1933px, 100vw" width="1933" height="814" alt="" fetchpriority="high" decoding="async" />
+    <div class="wrap">
+      <div class="hero__content">
         <p class="eyebrow">Strategie- &amp; Wirkungs-Architekt für KMU</p>
         <h1>Organisationen auf <em>Reiseflughöhe</em> bringen.</h1>
         <p class="lead">Mit Sicherheit, Struktur und Umsetzung. Strategieberatung für Unternehmen
@@ -194,28 +197,6 @@
           <!-- temporär: Zukunftspaket-Kampagne -->
           <a class="btn btn-secondary btn-lg" href="/zukunftspaket">Zukunftspaket: 65–80 % Förderung</a>
         </div>
-      </div>
-
-      <div class="hero-visual" aria-hidden="true">
-        <svg viewBox="0 0 480 320" role="img" aria-label="Illustration: Kurve steigt kontinuierlich an und erreicht eine stabile Reiseflughöhe">
-          <defs>
-            <linearGradient id="climb" x1="0" y1="0" x2="0" y2="1">
-              <stop offset="0%" stop-color="#517F34" stop-opacity="0.32"/>
-              <stop offset="100%" stop-color="#517F34" stop-opacity="0.02"/>
-            </linearGradient>
-          </defs>
-          <line x1="24" y1="72" x2="456" y2="72" stroke="#cfe0bb" stroke-width="1.5" stroke-dasharray="5 6" />
-          <text x="456" y="62" text-anchor="end" fill="#3f6427" font-family="Inter, sans-serif" font-size="13" font-weight="700">Reiseflughöhe</text>
-          <path d="M24,280 C110,270 150,230 190,170 C225,118 250,80 300,72 L456,72 L456,300 L24,300 Z" fill="url(#climb)"/>
-          <path d="M24,280 C110,270 150,230 190,170 C225,118 250,80 300,72 L456,72" fill="none" stroke="#517F34" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
-          <circle cx="24" cy="280" r="5" fill="#fff" stroke="#517F34" stroke-width="2.5"/>
-          <circle cx="300" cy="72" r="5" fill="#fff" stroke="#517F34" stroke-width="2.5"/>
-          <g transform="translate(300,72)">
-            <path d="M0,-14 L10,4 L2,2 L2,12 L-2,12 L-2,2 L-10,4 Z" fill="#3f6427" transform="rotate(55)"/>
-          </g>
-          <text x="24" y="304" fill="#4a4a4a" font-family="Inter, sans-serif" font-size="12">Start</text>
-          <text x="300" y="304" text-anchor="middle" fill="#4a4a4a" font-family="Inter, sans-serif" font-size="12">Struktur &amp; Sicherheit</text>
-        </svg>
       </div>
     </div>
   </header>
