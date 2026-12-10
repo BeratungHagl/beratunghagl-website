@@ -182,7 +182,7 @@ h2.big{color:#000}
 </div></header>
 
 <figure class="hero">
-  <img src="/assets/zukunftspaket/hero.jpg" width="1050" height="490" alt="20.000 Euro für die Zukunft Ihres Unternehmens. Mit 65 bis 80 Prozent Förderung. Alchimedus consulting network.">
+  <img src="/assets/zukunftspaket/hero.jpg" width="1050" height="490" alt="20.000 Euro für die Zukunft Ihres Unternehmens. Mit 65 bis 80 Prozent Förderung. Alchimedus Consulting Network.">
   <h1 class="sr">20.000 Euro für die Zukunft Ihres Unternehmens. Mit 65 bis 80 Prozent Förderung.</h1>
 </figure>
 
@@ -298,7 +298,7 @@ function applyConfig(){
   const label = firma || 'Ihre Beratungsfirma';
   document.title = '20.000 € Zukunftspaket' + (firma ? ' | ' + firma : '') + ' | Alchimedus Consulting Network';
   const logoHtml = c.logo ? '<img src="'+esc(c.logo)+'" alt="'+esc(label)+'">' : '<span class="txt">'+esc(label)+'</span>';
-  const nl = $('navLogo'); nl.innerHTML = logoHtml + '<span class="acn"><b>Alchimedus®</b>consulting network</span>';
+  const nl = $('navLogo'); nl.innerHTML = logoHtml + '<span class="acn"><b>Alchimedus®</b>Consulting Network</span>';
   nl.href = web || '#'; if (web) { nl.target = '_blank'; nl.rel = 'noopener'; } else { nl.removeAttribute('target'); }
   $('cLogo').innerHTML = c.logo ? '<img src="'+esc(c.logo)+'" alt="'+esc(label)+'">' : '<b>'+esc(label)+'</b>';
   $('cAddr').innerHTML = [firma && '<strong>'+esc(firma)+'</strong>', c.name && esc(c.name), c.strasse && esc(c.strasse), c.ort && esc(c.ort)].filter(Boolean).join('<br>') || '<span>Ihre Kontaktdaten erscheinen hier.</span>';
