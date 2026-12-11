@@ -13,6 +13,7 @@
 <!-- BLOG:START -->
 ## Blog
 - [Blog-Übersicht](https://andreas-hagl.de/blog): Blog von Andreas Hagl: Praxisberichte und Impulse zu Strategie, Organisation, KI, Digitalisierung und Förderung für kleine und mittlere Unternehmen.
+- [KI und Prozesse: Wo der Mittelstand wirklich Zeit spart — und wann daraus Wirkung wird](https://andreas-hagl.de/blog/ki-prozesse-zeit-sparen): Warum KI erst mit klaren Prozessen wirklich Zeit spart — und wie ein Fahrplan aus Zeitersparnis messbare Wirkung macht. Impulse für den Mittelstand.
 - [Co-Pilot statt Autopilot: Wie ein KI-Assistent meine Mailflut bändigt — ohne den persönlichen Ton zu verlieren](https://andreas-hagl.de/blog/co-pilot-statt-autopilot-ki-e-mail-assistent): Wie ein DSGVO-konformer KI-Assistent Antwortentwürfe vorbereitet — ohne automatischen Versand, ohne erfundene Angaben und im eigenen Ton. Ein Praxisbericht.
 <!-- BLOG:END -->
 
