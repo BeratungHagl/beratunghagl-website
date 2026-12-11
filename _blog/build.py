@@ -85,11 +85,25 @@ def parse_post(path):
         if not meta.get(req):
             sys.exit(f"{path.name}: Feld '{req}' fehlt")
     meta["slug"] = path.stem
-    meta["body"] = m.group(2).strip()
+    body = m.group(2).strip()
+    faq = []
+    if "<!-- FAQ -->" in body:
+        body, faq_raw = body.split("<!-- FAQ -->", 1)
+        body = body.strip()
+        q = None
+        for line in faq_raw.splitlines():
+            s = line.strip()
+            if s.startswith("F:"):
+                q = s[2:].strip()
+            elif s.startswith("A:") and q is not None:
+                faq.append((q, s[2:].strip()))
+                q = None
+    meta["body"] = body
+    meta["faq"] = faq
     meta["date_obj"] = date.fromisoformat(meta["date"])
     meta["updated"] = meta.get("updated") or meta["date"]
     meta["url"] = f"{SITE}/blog/{meta['slug']}"
-    text = re.sub(r"<[^>]+>", " ", meta["body"])
+    text = re.sub(r"<[^>]+>", " ", body + " " + " ".join(f"{q} {a}" for q, a in faq))
     meta["words"] = len(text.split())
     meta["minutes"] = max(1, round(meta["words"] / 200))
     if len(meta["description"]) > 160:
@@ -213,6 +227,16 @@ def render_post(p, posts, nav, footer):
             ],
         },
     ]
+    if p.get("faq"):
+        graph.append({
+            "@type": "FAQPage",
+            "@id": f"{p['url']}#faq",
+            "mainEntity": [
+                {"@type": "Question", "name": q,
+                 "acceptedAnswer": {"@type": "Answer", "text": re.sub(r"<[^>]+>", "", a)}}
+                for q, a in p["faq"]
+            ],
+        })
     extra = (f'<meta property="article:published_time" content="{p["date"]}" />\n'
              f'<meta property="article:modified_time" content="{p["updated"]}" />\n'
              f'<meta property="article:section" content="{e(p["category"])}" />\n'
@@ -240,6 +264,15 @@ def render_post(p, posts, nav, footer):
     if p.get("cta2_label") and p.get("cta2_href"):
         cta2 = f'\n        <a class="btn btn-ghost btn-lg" href="{e(p["cta2_href"])}">{e(p["cta2_label"])}</a>'
 
+    faq_html = ""
+    if p.get("faq"):
+        faq_items = "\n".join(
+            f"        <details>\n          <summary>{e(q)}</summary>\n          <p>{e(a)}</p>\n        </details>"
+            for q, a in p["faq"])
+        faq_html = ('\n  <section class="post-section post-faq">\n    <div class="wrap">\n'
+                    '      <h2>Häufige Fragen</h2>\n      <div class="faq">\n' + faq_items +
+                    '\n      </div>\n    </div>\n  </section>\n')
+
     return head(seo_title, p["description"], p["url"], "article", graph, extra) + f"""
 {nav}
 
@@ -266,7 +299,7 @@ def render_post(p, posts, nav, footer):
 {AUTHOR_BOX}{notes}
     </div>
   </section>
-{more}
+{faq_html}{more}
   <section class="gruen final-cta">
     <div class="wrap">
       <h2>{e(cta_title)}</h2>{cta_text}
