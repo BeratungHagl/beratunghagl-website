@@ -304,7 +304,7 @@ def render_post(p, posts, nav, footer):
     <div class="wrap">
       <h2>{e(cta_title)}</h2>{cta_text}
       <div class="btn-row">
-        <a class="btn btn-primary btn-lg" href="{CALENDLY}" target="_blank" rel="noopener">Strategie-Call buchen</a>{cta2}
+        <a class="btn btn-primary btn-lg" href="{CALENDLY}" target="_blank" rel="noopener">Kostenloses Erstgespräch buchen</a>{cta2}
       </div>
     </div>
   </section>
@@ -370,7 +370,7 @@ def render_index(posts, nav, footer):
       <h2>Lieber direkt sprechen?</h2>
       <p class="lead">Im kostenlosen Erstgespräch klären wir, wo in Ihrem Unternehmen der größte Hebel liegt.</p>
       <div class="btn-row">
-        <a class="btn btn-primary btn-lg" href="{CALENDLY}" target="_blank" rel="noopener">Strategie-Call buchen</a>
+        <a class="btn btn-primary btn-lg" href="{CALENDLY}" target="_blank" rel="noopener">Kostenloses Erstgespräch buchen</a>
       </div>
     </div>
   </section>
